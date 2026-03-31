@@ -1,0 +1,83 @@
+RESPECT
+ 关于
+ 
+ 归档
+软件安装方法
+ 发表于 2019-04-29   更新于 2020-05-24   阅读次数：
+sublime text3 安装
+破解sublime text3
+下载软件sublime [win]x64 3207.exe 安装
+在根目录下得到sublime_text.exe
+打开网站 open file 打开sublime_text.exe
+search for 中输入97 94 0D 00 然后查找。在同一页面下拉看到found 1 点击就看到了
+直接在上面修改把值改为 00 00 00 00 然后export，覆盖原文件。
+打开windows host 文件：c:\windows\System32\drivers\etc 添加
+127.0.0.1 www.sublimetext.com
+127.0.0.1 sublimetext.com
+127.0.0.1 sublimehq.com
+127.0.0.1 telemetry.sublimehq.com
+127.0.0.1 license.sublimehq.com
+# 为了下面方便再添加
+50.116.34.243 sublime.wbond.net
+50.116.34.243 packagecontrol.io
+以上是为了到时候打开 package install
+
+这时候可以打开sublime.exe。还是没有激活的状态，点击help-enter license 输入
+----- BEGIN LICENSE -----
+TwitterInc
+200 User License
+EA7E-890007
+1D77F72E 390CDD93 4DCBA022 FAF60790
+61AA12C0 A37081C5 D0316412 4584D136
+94D7F7D4 95BC8C1C 527DA828 560BB037
+D1EDDD8C AE7B379F 50C9D69D B35179EF
+2FE898C4 8E4277A8 555CE714 E1FB0E43
+D5D52613 C3D12E98 BC49967F 7652EED2
+9D2D2E61 67610860 6D338B72 5CF95C69
+E36B85CC 84991F19 7575D828 470A92AB
+------ END LICENSE ------
+这样就激活了。这个时候会遇到一个问题，打不开ctrl+shift+p 打不开install package control
+但是由于上面我们已经输入那个host了，所以也是可以打开的，但仍然链接不上，出错
+
+Package Control
+There are no packages available for installation
+Please see https://packagecontrol.io/docs/troubleshooting for help
+以上的都是吾爱破解网站 给出的方法,下面给出这个问题的解决方法
+
+配置packagecontrol.io
+利用简书上方法给出解决方法，他在这个简书上面说明了是由于 packagecontrol.io 访问不了导致的。所以他搞了一个自动爬取更新。
+点击 preferences-package settings -package control - settings User
+添加配置：
+
+{
+    "bootstrapped": true,
+    "channels":
+    [
+    "https://raw.githubusercontent.com/HBLong/channel_v3_daily/master/channel_v3.json"
+    ],
+}
+这样就基本上解决了，然后再汉化一下。输入package control：install package 回车键搜索chineselocalizations。然后安装即可汉化。
+
+以上就完成了sublime text3 的安装过程。
+
+愤怒的小鸟安装
+愤怒的小鸟星球大战
+压缩包：Angry Birds Star Wars.rar
+下载地址：http://www.matrixz.cf/?/Games/
+安装方法：点击链接-点击文件下载-解压文件-点击AngryBirdsStarWarss.exe打开即可
+
+愤怒的小鸟 地址：https://pan.baidu.com/s/1BrW8gv9ALRSh1DgTutRusg 密码：r0ve
+来源：吾爱破解https://www.52pojie.cn/thread-776363-1-1.html 包含软件：愤怒的小鸟星球大战免安装中文版
+愤怒的小鸟中文版 地铁跑酷中文版 注记：其中愤怒的小鸟季节版激活码
+
+AAAA-AAAA-AAAA-AAAA
+AAAA-BBBB-CCCC-DDDD
+XXOO-OOXX-XOXO-OXOX
+测试第一个即可。来源 https://zhidao.baidu.com/question/522455976.html
+
+ TES
+南师食堂点评 
+  
+
+© 2020  zzw
+ | 
